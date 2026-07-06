@@ -92,7 +92,7 @@ jobs:
 
       - name: Install Task
         if: steps.version.outputs.should_release == 'true'
-        uses: arduino/setup-task@v2
+        uses: arduino/setup-task@v3
 
       - name: Validate version metadata
         if: steps.version.outputs.should_release == 'true'
